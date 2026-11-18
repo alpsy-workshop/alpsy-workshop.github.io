@@ -35,21 +35,19 @@ ALPSY is organized by:
 
 Sponsors will be announced soon. -->
 
-<!-- TODO (ALPSY 2027): replace the line above with the sponsor table, e.g.
-<table>
-<tr>
-<td class='sponsor-cell'><a href='https://ethereum.org/en/'><img alt="Ethereum" src="/images/sponsor_logos/logo_ethereum.svg" title="Ethereum"></a></td>
-<td class='sponsor-cell'><a href='https://www.3milabs.tech/'><img alt="3MI Labs" src="/images/sponsor_logos/logo_3milabs.svg" title="3MI Labs"></a></td>
-</tr>
-</table>
-Logos go in static/images/sponsor_logos/.
+<!-- TODO (ALPSY 2027): replace the line above with the sponsor logos, e.g.
+<div class="sponsor-logos">
+<a href="https://ethereum.org/en/"><img alt="Ethereum" src="/images/sponsor_logos/logo_ethereum.svg" title="Ethereum"></a>
+<a href="https://www.3milabs.tech/"><img alt="3MI Labs" src="/images/sponsor_logos/logo_3milabs.svg" title="3MI Labs"></a>
+</div>
+Logos go in static/images/sponsor_logos/ and are all shown at the same height
+(assets/ananke/css/sponsors.css), so crop any empty margin out of the file first.
 -->
 
 
 ### SUPPORTED BY
 
-<table>
-<tr>
-<td class='sponsor-cell'><a href='https://www.uibk.ac.at'><img alt="UIBK" src="/images/sponsor_logos/logo_uibk.svg" title="UIBK"></a></td><td class='sponsor-cell'><a href='https://www.tugraz.at/'><img alt="TU Graz" src="/images/sponsor_logos/logo_tug.svg" title="TU Graz"></a></td>
-</tr>
-</table>
+<div class="sponsor-logos">
+<a href="https://www.uibk.ac.at"><img alt="UIBK" src="/images/sponsor_logos/logo_uibk.svg" title="UIBK"></a>
+<a href="https://www.tugraz.at/"><img alt="TU Graz" src="/images/sponsor_logos/logo_tug.svg" title="TU Graz"></a>
+</div>

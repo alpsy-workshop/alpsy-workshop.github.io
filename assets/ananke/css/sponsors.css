@@ -1,0 +1,35 @@
+/*
+  Sponsor / supporter logos on the home page (content/en/_index.md).
+  Every logo gets the same height, so they line up whatever their file size;
+  the row wraps on narrow screens.
+*/
+
+.sponsor-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem 2.5rem;
+  margin: 1.5em 0 2.5em;
+}
+
+.sponsor-logos a {
+  display: block;
+  line-height: 0;
+}
+
+.sponsor-logos img {
+  display: block;
+  height: 56px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 30em) {
+  .sponsor-logos {
+    gap: 1rem 1.5rem;
+  }
+  .sponsor-logos img {
+    height: 40px;
+  }
+}

@@ -40,4 +40,4 @@ enableRobotsTXT = false
   # background_color_class = "bg-black"
   recent_posts_number = 0
   # extra stylesheets from assets/ananke/css/, bundled into the main CSS
-  custom_css = ["nav.css"]
+  custom_css = ["nav.css", "sponsors.css"]
