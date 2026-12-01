@@ -1,6 +1,6 @@
 ---
 title: "ALPSY"
-description: "Algebraic Aspects in the Design and Cryptanalysis of Modern Symmetric Cryptography"
+description: "Algebraic Aspects in the Design and Cryptanalysis of Modern Cryptography"
 featured_image: "/images/obergurgl-l.jpg"
 ---
 
