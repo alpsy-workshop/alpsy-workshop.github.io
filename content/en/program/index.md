@@ -168,13 +168,23 @@ The format of ALPSY is flexible and can be adjusted to provide time for discussi
     <div class="speaker-card-body">
       <div class="speaker-card-name"><a href="https://www.brunobuchberger.com/">Bruno Buchberger</a></div>
       <div class="speaker-card-affil">RISC, Johannes Kepler University Linz — Austria</div>
-      <!-- TODO (ALPSY 2027): add the talk once known (see the template below).
       <ul class="speaker-card-talks">
         <li>
-          <span class="talk-title">Talk title</span>
+          <span class="talk-title">Will AI Kill Mathematics? Reflections on the Future of Our Field </span> 
+          <details class="abstract"><summary></summary>
+            <div class="abstract-text">
+“Machines” are beginning to do what we once thought required human mathematical genius.
+
+In this talk, I will first examine the fields that converge in this new landscape: computer algebra, automated reasoning, symbolic computation, machine learning, natural language processing, automated programming, neuro-symbolics, and artificial intelligence. I will show how these areas – each just being a sub-area of mathematics – relate to one another and amplify one another. Together, they drive the automation of mathematical theory creation. The synergy among them has, unexpectedly for most (though dreamt of and predicted by a few), grown into systems like Claude, Aristotle, GitHub Copilot, and Leanstral - systems that may soon radically change how we invent, present, teach, and apply mathematics.
+
+The core of the talk is personal: I will offer my personal answers to a cascade of urgent questions. Where does human creativity fit in this new era? Should we be afraid of a “math winter”? What should mathematical education become? What is the “White-Box–Black-Box” principle in the age of AI-powered mathematics? What future awaits established mathematical software platforms such as Mathematica and Maple? How must mathematical journals reimagine their roles? How can we responsibly shape the next stages of automated mathematics and its role in automated science? And what does Gödel have to say to us today?
+
+I will close with a brief look at how I will likely revive my own early (1995–2002) efforts to automate mathematics in the THEOREMA Project, in light of everything that has happened since then. In other words: Would Gröbner, today, still take Buchberger as a Ph.D. student?
+            </div>
+          </details>
         </li>
       </ul>
-      -->
+      
     </div>
   </div>
 
