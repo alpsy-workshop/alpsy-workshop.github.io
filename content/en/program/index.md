@@ -185,7 +185,7 @@ I will close with a brief look at how I will likely revive my own early (1995–
         </li>
       </ul>
       
-    </div>
+  
   </div>
 
 </div>
